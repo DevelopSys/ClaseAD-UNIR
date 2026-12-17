@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<BorderPane
+        fx:controller="org.example.pedidosfx.controller.LoginController"
+        maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="300.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <top>
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Pedidos APP" BorderPane.alignment="CENTER" />
+   </top>
+   <bottom>
+      <FlowPane alignment="CENTER" hgap="20.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="btnLimpiar" mnemonicParsing="false" text="Limpiar" />
+            <Button fx:id="btnLogin" mnemonicParsing="false" text="Login" />
+         </children>
+         <padding>
+            <Insets bottom="20.0" top="20.0" />
+         </padding>
+      </FlowPane>
+   </bottom>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+   <center>
+      <VBox maxHeight="-Infinity" prefWidth="100.0" BorderPane.alignment="CENTER">
+         <children>
+            <TextField fx:id="editCorreo" promptText="introduce correo">
+               <VBox.margin>
+                  <Insets bottom="20.0" />
+               </VBox.margin>
+            </TextField>
+            <TextField fx:id="editPass" promptText="introduce pass" />
+         </children>
+      </VBox>
+   </center>
+</BorderPane>

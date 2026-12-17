@@ -1,0 +1,20 @@
+Model
+	Student -> atributos / constructores / metodos
+	Teacher -> atributos / constructores / metodos
+Control
+	School ->  	atributos / constructores / metodos Son la logica de la app
+				no confundir con la parte CRUD de la ap
+
+	APIManager -> acciones sobre API
+	FileManager -> acciones sobre ficheros
+Dao
+	StudentDAO -> CRUD del student -> solo de la base de datos
+	TeacherDAO -> CRUD del teacher -> solo de la base de datos
+
+Database
+
+model
+dto
+repository
+service
+controller
